@@ -1,6 +1,6 @@
 # Weekly schedule template
 # Push/Pull/Legs + Running rotation
-# Última revisió: 2026-11-15 (HOME GYM MODE, back from Honduras)
+# Última revisió: 2026-11-28 (Sunday = pull one-off, before Las Vegas 30/11-5/12; revert the Sunday rest day after)
 
 week:
   monday:
@@ -53,7 +53,9 @@ week:
     icon: "🏃"
 
   sunday:
-    type: "rest"
-    duration: 0
-    description: "Rest day - active recovery (walking, stretching) encouraged"
-    icon: "🧘"
+    type: "gym"
+    workout: "pull"
+    duration: 45
+    description: "Pull + abs. One-off: the back session that has not happened since 28/10, moved here before the Las Vegas week"
+    icon: "🏋️"
+    includeAbs: true
