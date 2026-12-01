@@ -21,31 +21,31 @@ week:
   tuesday:
     type: "gym"
     workout: "hotel_push"
-    duration: 40
-    description: "Hotel push at 06:00: machine chest press, machine shoulder press, then dumbbell lateral raise, triceps and the ab crunch machine"
+    duration: 55
+    description: "Hotel push at 06:00: machine chest press 4x10, machine shoulder press 4x10, lateral raise, rope pushdown, ab crunch machine. 29 sets with abs, about 53 min"
     icon: "🏋️"
     includeAbs: true
 
   wednesday:
     type: "gym"
     workout: "hotel_pull"
-    duration: 40
-    description: "Hotel pull at 06:00: vertical traction (lat pulldown) machine, then one-arm DB row, bent-over row, face pull, curls"
+    duration: 50
+    description: "Hotel pull at 06:00: vertical traction machine 4x10, one-arm DB row, face pull, DB curl, ab crunch machine. 28 sets with abs, about 51 min"
     icon: "🏋️"
     includeAbs: true
 
   thursday:
     type: "gym"
     workout: "hotel_cardio"
-    duration: 30
+    duration: 35
     description: "Treadmill Zone 2 35' or bike 25-30'. Conference day: this is the session, not a run outside"
     icon: "🏃"
 
   friday:
     type: "gym"
     workout: "hotel_legs"
-    duration: 40
-    description: "Hotel legs at 06:00: goblet squat, split squat, DB Romanian deadlift, reverse lunge, calves, plank"
+    duration: 50
+    description: "Hotel legs at 06:00: goblet squat, split squat, DB Romanian deadlift, calf raise, plank. 28 sets with abs, about 51 min"
     icon: "🏋️"
     includeAbs: true
 

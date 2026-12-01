@@ -129,6 +129,31 @@ for day in DAYS:
         if opt.get("type") in ("gym", "run"):
             check_workout_ref(opt, f"schedule {day} option {i}")
 
+# Session length guard. Owner rule: a session must fit in 60 minutes.
+# Model: measured pace from his own logs (34 sets in 61 minutes on 2026-11-23,
+# warm-up included) = 1.65 min per set plus a 5 minute warm-up. The four abs
+# exercises auto-added to gym days are 3 sets each.
+ABS_SETS = 12
+PACE_MIN_PER_SET = 1.65
+WARMUP_MIN = 5
+warnings = []
+for day in DAYS:
+    block = week.get(day) or {}
+    if block.get("type") != "gym":
+        continue
+    cat = categories.get(block.get("workout")) or {}
+    sets = sum(int(e.get("sets") or 0) for e in (cat.get("exercises") or []))
+    if block.get("includeAbs"):
+        sets += ABS_SETS
+    est = WARMUP_MIN + PACE_MIN_PER_SET * sets
+    flag = "" if est <= 60 else "  <-- OVER 60 MIN"
+    warnings.append(f"  {day:9s} {block.get('workout'):24s} {sets:3d} sets -> ~{round(est):2d} min{flag}")
+    if est > 60:
+        err(f"schedule {day}: {block.get('workout')} projects {round(est)} min, over the 60 minute cap")
+
+print("Session length estimate:")
+print("\n".join(warnings))
+
 if errors:
     print("\n".join(errors))
     sys.exit(f"\n{len(errors)} validation error(s)")

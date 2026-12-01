@@ -143,6 +143,11 @@ CURATED = {
     "couch stretch": "intermediate hip flexor and quad stretch",
     "post-meal walk": "walking on incline treadmill",
     "rope triceps pushdown": "cable pushdown (with rope attachment)",
+    # Travel — hotel selectorized machines (The LINQ, Las Vegas 30/11-5/12)
+    "machine chest press": "lever chest press",
+    "machine shoulder press": "lever shoulder press",
+    "vertical traction (lat pulldown machine)": "lever front pulldown",
+    "machine abdominal crunch": "lever seated crunch (chest pad)",
 }
 
 

@@ -1,5 +1,6 @@
 category: Hotel Legs
-description: Dumbbells or a kettlebell and a bench
+description: One squat, one single-leg, one hinge, calves and plank. One movement
+  per pattern, 60 min cap
 icon: 🦵
 exercises:
 - id: tg_goblet_squat
@@ -56,21 +57,6 @@ exercises:
   demo: exercises/1459-rR0LJzx.gif
   startingWeight: 25.21
   notes: Reference load per dumbbell, taken from your home leg curl.
-- id: tg_lunge
-  name: Dumbbell Reverse Lunge
-  sets: 3
-  reps: 10
-  muscle: Glutes
-  equipment: Dumbbells
-  description: 'Setup: Standing, dumbbells at the sides.
-
-    Execution: Step back, drop the back knee toward the floor, push through the front
-    heel to return.
-
-    '
-  demo: exercises/0381-SSsBDwB.gif
-  startingWeight: 9.07
-  notes: Reference load per dumbbell, same as the home walking lunges.
 - id: tg_calf_raise
   name: Standing Calf Raise
   sets: 3

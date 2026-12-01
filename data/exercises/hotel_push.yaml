@@ -1,5 +1,6 @@
 category: Hotel Push
-description: 'Selectorized machines first (chest press, shoulder press), dumbbells and a bench after: no barbell in a hotel gym'
+description: Machines first (chest press, shoulder press), then one lateral raise,
+  one triceps and the crunch machine. One movement per pattern, 60 min cap
 icon: 🏋️
 exercises:
 - id: tp_machine_chest_press
@@ -22,7 +23,17 @@ exercises:
   notes: 'Reference load from your home chest press machine (39.03 kg). A different
     brand of machine moves a different lever arm, so the number does NOT transfer:
     find the pin that lets you do 10 clean reps and log what the stack actually says.
-    If the hotel machine feels much heavier than 39.03, it is the machine, not you.'
+    If the hotel machine feels much heavier than 39.03, it is the machine, not you.
+    Reference load from your home chest press machine (39.03 kg). A different brand
+    of machine moves a different lever arm, so the number does NOT transfer: find
+    the pin that gives 10 clean reps. Machine busy? Dumbbell bench press 4x10 at 27.29
+    per hand is the substitute, not an addition. Reference load from your home chest
+    press machine (39.03 kg). A different brand of machine moves a different lever
+    arm, so the number does NOT transfer: find the pin that gives 10 clean reps. Machine
+    busy? Dumbbell bench press 4x10 at 27.29 per hand is the substitute, not an addition.
+    Two sets of push-ups are the finisher only if the clock is under 45 minutes when
+    you get there.'
+  demo: exercises/0576-DOoWcnA.gif
 - id: tp_machine_shoulder_press
   name: Machine Shoulder Press
   sets: 4
@@ -36,72 +47,18 @@ exercises:
     Execution: Press up without arching the lower back, lower slowly to the ear line.
 
     Key points: This is the lift that was skipped for a week and only just came back
-    (4 of 4 sets on 23/11 at 22.27 then 17.74). A machine holds the load for you, so
-    it is the best place to keep the pattern honest while travelling.
+    (4 of 4 sets on 23/11 at 22.27 then 17.74). A machine holds the load for you,
+    so it is the best place to keep the pattern honest while travelling.
 
     '
-  notes: 'Reference load from your home overhead press (24.54 kg), which is still the
-    weakest lift in the plan. Use the machine as the PRIMARY shoulder press on the
-    road and keep the seated dumbbell press as the backup, not the other way round:
-    the machine lets you fail safely without a spotter.'
-- id: tp_db_bench
-  name: Dumbbell Bench Press
-  sets: 4
-  reps: 10
-  muscle: Chest
-  equipment: Dumbbells + bench
-  description: 'Setup: Lie flat, feet planted, dumbbells at chest level, elbows at
-    about 45 degrees from the torso.
-
-    Execution: Press up and slightly together without clanging the dumbbells, then
-    lower for three seconds.
-
-    Tip: No bench? Do a Dumbbell Floor Press on a mat: the floor caps the range but
-    protects the shoulders.
-
-    '
-  notes: Reference load per dumbbell, taken from your home incline dumbbell press.
-    Your barbell bench (47.22 kg) is total bar + plates, so it is not comparable per
-    hand. The main press of the day. Get two sets at your top weight before adding
-    anything.
-  demo: exercises/0289-SpYC0Kp.gif
-  startingWeight: 27.29
-- id: tp_incline_db
-  name: Incline Dumbbell Press
-  sets: 3
-  reps: 10
-  muscle: Upper chest
-  equipment: Dumbbells + incline bench
-  description: 'Setup: Bench at 30 degrees, not higher, or the front delts take over
-    from the chest.
-
-    Execution: Press straight up over the collar bone, lower to a three-second count.
-
-    Tip: No incline bench? Raise one end of a flat bench on a plyo box, or overhead-press
-    instead.
-
-    '
-  demo: exercises/0314-ns0SIbU.gif
-  startingWeight: 27.29
-  notes: Reference load same as the home incline dumbbell press.
-- id: tp_db_ohp
-  name: Seated Dumbbell Overhead Press
-  sets: 4
-  reps: 10
-  muscle: Shoulders
-  equipment: Dumbbells + bench
-  description: 'Setup: Back supported, dumbbells at shoulder height, wrists stacked
-    over elbows.
-
-    Execution: Press to lockout without arching the lower back, lower under control.
-
-    Key points: Ribs down, glutes tight. If the back arches, reduce the weight, not
-    the reps.
-
-    '
-  demo: exercises/0405-znQUdHY.gif
-  startingWeight: 24.54
-  notes: Reference load from your home overhead press.
+  notes: 'Reference load from your home overhead press (24.54 kg), which is still
+    the weakest lift in the plan. Use the machine as the PRIMARY shoulder press on
+    the road and keep the seated dumbbell press as the backup, not the other way round:
+    the machine lets you fail safely without a spotter. Machine holds the load for
+    you, which is why it is the primary shoulder press on the road: no spotter needed
+    to fail safely. Substitute if busy: seated dumbbell overhead press, but NOT after
+    this one, same pattern.'
+  demo: exercises/0603-67n3r98.gif
 - id: tp_lateral_raise
   name: Dumbbell Lateral Raise
   sets: 3
@@ -120,22 +77,6 @@ exercises:
   startingWeight: 18.38
   notes: Reference load from your home dumbbell lateral raise. Hotel racks often stop
     well below this.
-- id: tp_oh_triceps
-  name: Overhead Dumbbell Triceps Extension
-  sets: 3
-  reps: 12
-  muscle: Triceps
-  equipment: One dumbbell
-  description: 'Setup: Both hands cupping one dumbbell, arms overhead, elbows pointing
-    forward.
-
-    Execution: Lower behind the head until the forearms touch the biceps, press back
-    to lockout.
-
-    '
-  demo: exercises/2188-kont8Ut.gif
-  startingWeight: 13.63
-  notes: Reference load from your home overhead triceps extension.
 - id: tp_rope_pushdown
   name: Rope Triceps Pushdown
   sets: 3
@@ -155,21 +96,6 @@ exercises:
     or do both.
   demo: exercises/0200-dU605di.gif
   startingWeight: 17.94
-- id: tp_kickback_dips
-  name: Bench Dips
-  sets: 3
-  reps: 12
-  muscle: Triceps
-  equipment: Bench or chair
-  description: 'Setup: Hands on the bench behind you, fingers forward, legs extended.
-
-    Execution: Lower until the elbows reach 90 degrees, press back up.
-
-    Tip: Elbows stay pointing straight back, not out to the sides.
-
-    '
-  demo: exercises/0129-RrLske5.gif
-  notes: Bodyweight, no load to set.
 - id: tp_machine_ab_crunch
   name: Machine Abdominal Crunch
   sets: 3
@@ -180,29 +106,12 @@ exercises:
   description: 'Setup: Seat height so the chest pad sits on the sternum and the hips
     stay down, feet hooked.
 
-    Execution: Curl the ribs toward the pelvis, exhale at the bottom, then return for
-    a three-second count without letting the stack slam.
+    Execution: Curl the ribs toward the pelvis, exhale at the bottom, then return
+    for a three-second count without letting the stack slam.
 
-    Key points: A short, hard squeeze, not a long sit-up. If the hips lift or the lower
-    back rounds hard, the pad is too low or the weight is too high.'
+    Key points: A short, hard squeeze, not a long sit-up. If the hips lift or the
+    lower back rounds hard, the pad is too low or the weight is too high.'
   notes: 'The LINQ has this machine, so it replaces floor crunches on the road. Start
-    light: the cable crunch was dropped on 2026-09-18 for loading the lower back, and
-    a machine that pulls you into flexion can do the same if you chase the stack.'
-- id: tp_pushups
-  name: Push-Ups
-  sets: 2
-  reps: 20
-  muscle: Chest
-  equipment: None
-  description: 'Execution: One set to near failure as a finisher, body in one line,
-    elbows at 45 degrees.
-
-    Tip: Too easy? Elevate the feet on the bench.
-
-    '
-  demo: exercises/0662-I4hDWkc.gif
-  notes: 'Target 20 clean reps per set, two sets, 90 seconds rest. Bodyweight for
-    you is roughly 57 kg on the hands at 88.7 kg, heavier than your 47 kg bench, so
-    20 is a real working set and not a warm-down. The second set will honestly land
-    around 12-15: log what you actually do. Clearing 20 twice with reps in reserve?
-    Put the feet on the bench. Cannot reach 10? Hands on the bench or on the knees.'
+    light: the cable crunch was dropped on 2026-09-18 for loading the lower back,
+    and a machine that pulls you into flexion can do the same if you chase the stack.'
+  demo: exercises/0595-ZnJHhMk.gif

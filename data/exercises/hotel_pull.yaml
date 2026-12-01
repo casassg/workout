@@ -1,5 +1,6 @@
 category: Hotel Pull
-description: 'Vertical traction (lat pulldown) machine first, then dumbbell rows and curls'
+description: Vertical traction machine first, then one row, one face pull, one curl
+  and the crunch machine. One movement per pattern, 60 min cap
 icon: 🪢
 exercises:
 - id: tl_vertical_traction
@@ -20,12 +21,15 @@ exercises:
 
     '
   notes: 'Reference load from your home lat pulldown (54.02 kg, all four sets on 29/11).
-    This replaces the one-arm dumbbell row as the MAIN back lift when the gym has the
-    machine, because it is the same movement as home and the load is not limited by
-    what the dumbbell rack goes up to.'
+    This replaces the one-arm dumbbell row as the MAIN back lift when the gym has
+    the machine, because it is the same movement as home and the load is not limited
+    by what the dumbbell rack goes up to. Vertical traction is the machine lat pulldown,
+    so 54.02 kg should carry over almost intact. Substitute if busy: one-arm dumbbell
+    row, which is already in the session as the second back movement.'
+  demo: exercises/0579-7F1DVzn.gif
 - id: tl_one_arm_row
   name: One-Arm Dumbbell Row
-  sets: 4
+  sets: 3
   reps: 10
   muscle: Back
   equipment: Dumbbell + bench
@@ -41,47 +45,6 @@ exercises:
     replaces the lat pulldown. Do both arms, same number of sets.
   demo: exercises/0292-C0MA9bC.gif
   startingWeight: 29.08
-- id: tl_bent_over_row
-  name: Two-Arm Dumbbell Bent-Over Row
-  sets: 3
-  reps: 10
-  muscle: Back
-  equipment: Dumbbells
-  description: 'Setup: Hinge to about 45 degrees, knees soft, dumbbells hanging, spine
-    neutral.
-
-    Execution: Row both dumbbells to the ribs, squeeze the shoulder blades, lower
-    slowly.
-
-    '
-  demo: exercises/0293-BJ0Hz5L.gif
-  startingWeight: 22.68
-  notes: 'When the hotel rack is light, THIS is the volume lift, not the one-arm row:
-    two dumbbells at 20 kg is 40 kg of total load, more than any single dumbbell the
-    rack will give you for a one-arm row. If the one-arm row feels capped, do not
-    skip this one.'
-- id: tl_reverse_fly
-  name: Dumbbell Reverse Fly
-  sets: 3
-  reps: 12
-  muscle: Rear delts
-  equipment: Dumbbells
-  description: 'Setup: hinge at the hips until the torso is near horizontal, dumbbells
-    hanging, soft knees, flat back.
-
-    Execution: raise both arms OUT TO THE SIDES with a slight bend in the elbow, thumbs
-    pointing down, until they reach shoulder height, then lower slowly.
-
-    Key points: this is NOT the lateral raise. The lateral raise is done standing
-    upright with the arms out to the sides; the reverse fly is done BENT OVER with
-    the arms out to the sides, and it hits the rear delts and the upper back, which
-    is the whole point of doing it on pull day. Light weight, strict form: if the
-    arms end up in front of the body, it has become a row.'
-  notes: 'Rear delts, bent over, thumbs down. The face pull above is the first choice
-    because the hotel has the rope; this one is the backup or the finisher. Careful
-    not to swap it for a lateral raise: they look similar and train different muscles.'
-  demo: exercises/0383-EAs3xL9.gif
-  startingWeight: 9.07
 - id: tl_face_pull
   name: Face Pull
   sets: 3
@@ -114,40 +77,6 @@ exercises:
   demo: exercises/0294-NbVPDMW.gif
   startingWeight: 22.94
   notes: Reference load from your home standing dumbbell curl.
-- id: tl_hammer_curl
-  name: Hammer Curl
-  sets: 3
-  reps: 10
-  muscle: Biceps + forearms
-  equipment: Dumbbells
-  description: 'Setup: Neutral grip, thumbs up, elbows pinned.
-
-    Execution: Curl straight up, no rotation, slow on the way down.
-
-    '
-  demo: exercises/0313-slDvUAU.gif
-  startingWeight: 22.75
-  notes: Reference load from your home hammer curl.
-- id: tl_pullover
-  name: Dumbbell Pullover
-  sets: 3
-  reps: 12
-  muscle: Lats
-  equipment: One dumbbell + bench
-  description: 'Setup: Lying flat, both hands on one dumbbell overhead, arms slightly
-    bent.
-
-    Execution: Take the dumbbell back over the head until you feel the stretch, then
-    pull it to the chest.
-
-    Tip: Light weight, this one is about the stretch.
-
-    '
-  demo: exercises/0375-9XjtHvS.gif
-  startingWeight: 22.48
-  notes: 'The lats also live on the cable station the hotel has: a straight-arm pulldown
-    with the rope or the bar is the same movement with constant tension and no awkward
-    setup. If the pullover feels clumsy with the dumbbells on offer, swap it for that.'
 - id: tl_machine_ab_crunch
   name: Machine Abdominal Crunch
   sets: 3
@@ -158,25 +87,12 @@ exercises:
   description: 'Setup: Seat height so the chest pad sits on the sternum and the hips
     stay down, feet hooked.
 
-    Execution: Curl the ribs toward the pelvis, exhale at the bottom, then return for
-    a three-second count without letting the stack slam.
+    Execution: Curl the ribs toward the pelvis, exhale at the bottom, then return
+    for a three-second count without letting the stack slam.
 
-    Key points: A short, hard squeeze, not a long sit-up. If the hips lift or the lower
-    back rounds hard, the pad is too low or the weight is too high.'
+    Key points: A short, hard squeeze, not a long sit-up. If the hips lift or the
+    lower back rounds hard, the pad is too low or the weight is too high.'
   notes: 'The LINQ has this machine, so it replaces floor crunches on the road. Start
-    light: the cable crunch was dropped on 2026-09-18 for loading the lower back, and
-    a machine that pulls you into flexion can do the same if you chase the stack.'
-- id: tl_dead_hang
-  name: Dead Hang or Pull-Ups
-  sets: 3
-  reps: 30-45s
-  muscle: Grip + lats
-  equipment: Pull-up bar if the gym has one
-  description: 'Execution: Hang with the shoulders active, or do pull-ups if there
-    is a bar you can reach.
-
-    Tip: No bar in the hotel gym? Skip it and add one more set of rows.
-
-    '
-  demo: exercises/0652-lBDjFxJ.gif
-  notes: 'Bodyweight: hang time or pull-ups, no load.'
+    light: the cable crunch was dropped on 2026-09-18 for loading the lower back,
+    and a machine that pulls you into flexion can do the same if you chase the stack.'
+  demo: exercises/0595-ZnJHhMk.gif
