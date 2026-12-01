@@ -1,7 +1,28 @@
 category: Hotel Pull
-description: 'Dumbbells and a bench only: rows replace the lat pulldown stack'
+description: 'Vertical traction (lat pulldown) machine first, then dumbbell rows and curls'
 icon: 🪢
 exercises:
+- id: tl_vertical_traction
+  name: Vertical Traction (Lat Pulldown Machine)
+  sets: 4
+  reps: 10
+  muscle: Back
+  equipment: Vertical traction machine
+  startingWeight: 54.02
+  description: 'Setup: Thigh pad snug, grip just outside the shoulders, chest up and
+    a slight lean back.
+
+    Execution: Pull the handles to the upper chest, drive the elbows down toward the
+    ribs, then let the stack rise for a three-second count.
+
+    Key points: Vertical traction is the machine version of the lat pulldown, so this
+    is the one lift where your home number should carry over almost intact.
+
+    '
+  notes: 'Reference load from your home lat pulldown (54.02 kg, all four sets on 29/11).
+    This replaces the one-arm dumbbell row as the MAIN back lift when the gym has the
+    machine, because it is the same movement as home and the load is not limited by
+    what the dumbbell rack goes up to.'
 - id: tl_one_arm_row
   name: One-Arm Dumbbell Row
   sets: 4
@@ -127,6 +148,24 @@ exercises:
   notes: 'The lats also live on the cable station the hotel has: a straight-arm pulldown
     with the rope or the bar is the same movement with constant tension and no awkward
     setup. If the pullover feels clumsy with the dumbbells on offer, swap it for that.'
+- id: tl_machine_ab_crunch
+  name: Machine Abdominal Crunch
+  sets: 3
+  reps: 12
+  muscle: Abs
+  equipment: Abdominal crunch machine
+  startingWeight: 0
+  description: 'Setup: Seat height so the chest pad sits on the sternum and the hips
+    stay down, feet hooked.
+
+    Execution: Curl the ribs toward the pelvis, exhale at the bottom, then return for
+    a three-second count without letting the stack slam.
+
+    Key points: A short, hard squeeze, not a long sit-up. If the hips lift or the lower
+    back rounds hard, the pad is too low or the weight is too high.'
+  notes: 'The LINQ has this machine, so it replaces floor crunches on the road. Start
+    light: the cable crunch was dropped on 2026-09-18 for loading the lower back, and
+    a machine that pulls you into flexion can do the same if you chase the stack.'
 - id: tl_dead_hang
   name: Dead Hang or Pull-Ups
   sets: 3

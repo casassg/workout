@@ -22,7 +22,7 @@ week:
     type: "gym"
     workout: "hotel_push"
     duration: 40
-    description: "Hotel push at 06:00: dumbbell bench, DB overhead press, lateral raise, triceps, dips. DBs only, no barbell"
+    description: "Hotel push at 06:00: machine chest press, machine shoulder press, then dumbbell lateral raise, triceps and the ab crunch machine"
     icon: "🏋️"
     includeAbs: true
 
@@ -30,7 +30,7 @@ week:
     type: "gym"
     workout: "hotel_pull"
     duration: 40
-    description: "Hotel pull at 06:00: one-arm DB row, bent-over row, reverse fly, face pull, curls, pullover"
+    description: "Hotel pull at 06:00: vertical traction (lat pulldown) machine, then one-arm DB row, bent-over row, face pull, curls"
     icon: "🏋️"
     includeAbs: true
 

@@ -1,7 +1,49 @@
 category: Hotel Push
-description: 'Dumbbells and a bench only: no barbell in a hotel gym'
+description: 'Selectorized machines first (chest press, shoulder press), dumbbells and a bench after: no barbell in a hotel gym'
 icon: 🏋️
 exercises:
+- id: tp_machine_chest_press
+  name: Machine Chest Press
+  sets: 4
+  reps: 10
+  muscle: Chest
+  equipment: Chest press machine
+  startingWeight: 39.03
+  description: 'Setup: Seat height so the handles sit at mid-chest, not at the collarbone.
+    Back flat against the pad, feet planted.
+
+    Execution: Press out without locking the elbows hard, return for a three-second
+    count until the hands are level with the chest.
+
+    Key points: This is the machine that exists at The LINQ, so it replaces the dumbbell
+    bench as the main press of the day.
+
+    '
+  notes: 'Reference load from your home chest press machine (39.03 kg). A different
+    brand of machine moves a different lever arm, so the number does NOT transfer:
+    find the pin that lets you do 10 clean reps and log what the stack actually says.
+    If the hotel machine feels much heavier than 39.03, it is the machine, not you.'
+- id: tp_machine_shoulder_press
+  name: Machine Shoulder Press
+  sets: 4
+  reps: 10
+  muscle: Shoulders
+  equipment: Shoulder press machine
+  startingWeight: 24.54
+  description: 'Setup: Seat back high enough that the handles start at shoulder height,
+    ribs down.
+
+    Execution: Press up without arching the lower back, lower slowly to the ear line.
+
+    Key points: This is the lift that was skipped for a week and only just came back
+    (4 of 4 sets on 23/11 at 22.27 then 17.74). A machine holds the load for you, so
+    it is the best place to keep the pattern honest while travelling.
+
+    '
+  notes: 'Reference load from your home overhead press (24.54 kg), which is still the
+    weakest lift in the plan. Use the machine as the PRIMARY shoulder press on the
+    road and keep the seated dumbbell press as the backup, not the other way round:
+    the machine lets you fail safely without a spotter.'
 - id: tp_db_bench
   name: Dumbbell Bench Press
   sets: 4
@@ -128,6 +170,24 @@ exercises:
     '
   demo: exercises/0129-RrLske5.gif
   notes: Bodyweight, no load to set.
+- id: tp_machine_ab_crunch
+  name: Machine Abdominal Crunch
+  sets: 3
+  reps: 12
+  muscle: Abs
+  equipment: Abdominal crunch machine
+  startingWeight: 0
+  description: 'Setup: Seat height so the chest pad sits on the sternum and the hips
+    stay down, feet hooked.
+
+    Execution: Curl the ribs toward the pelvis, exhale at the bottom, then return for
+    a three-second count without letting the stack slam.
+
+    Key points: A short, hard squeeze, not a long sit-up. If the hips lift or the lower
+    back rounds hard, the pad is too low or the weight is too high.'
+  notes: 'The LINQ has this machine, so it replaces floor crunches on the road. Start
+    light: the cable crunch was dropped on 2026-09-18 for loading the lower back, and
+    a machine that pulls you into flexion can do the same if you chase the stack.'
 - id: tp_pushups
   name: Push-Ups
   sets: 2
