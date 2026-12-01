@@ -21,8 +21,8 @@ week:
   tuesday:
     type: "gym"
     workout: "hotel_push"
-    duration: 55
-    description: "Hotel push at 06:00: machine chest press 4x10, machine shoulder press 4x10, lateral raise, rope pushdown, ab crunch machine. 29 sets with abs, about 53 min"
+    duration: 60
+    description: "Hotel push at 06:00: machine chest press, dumbbell bench 3x10, incline DB press 3x10, machine shoulder press 4x10, lateral raise, rope pushdown, ab crunch machine. 33 sets with abs, about 59 min"
     icon: "🏋️"
     includeAbs: true
 

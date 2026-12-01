@@ -1,11 +1,12 @@
 category: Hotel Push
-description: Machines first (chest press, shoulder press), then one lateral raise,
-  one triceps and the crunch machine. One movement per pattern, 60 min cap
+description: 'Selectorized machines plus dumbbells: one machine chest press, then
+  the dumbbell bench and incline press, the shoulder press machine, lateral raise,
+  rope pushdown and the crunch machine. 60 min cap'
 icon: 🏋️
 exercises:
 - id: tp_machine_chest_press
   name: Machine Chest Press
-  sets: 4
+  sets: 3
   reps: 10
   muscle: Chest
   equipment: Chest press machine
@@ -34,6 +35,47 @@ exercises:
     Two sets of push-ups are the finisher only if the clock is under 45 minutes when
     you get there.'
   demo: exercises/0576-DOoWcnA.gif
+- id: tp_db_bench
+  name: Dumbbell Bench Press
+  sets: 3
+  reps: 10
+  muscle: Chest
+  equipment: Dumbbells + bench
+  description: 'Setup: Lie flat, feet planted, dumbbells at chest level, elbows at
+    about 45 degrees from the torso.
+
+    Execution: Press up and slightly together without clanging the dumbbells, then
+    lower for three seconds.
+
+    Tip: No bench? Do a Dumbbell Floor Press on a mat: the floor caps the range but
+    protects the shoulders.
+
+    '
+  notes: 'Reference load per dumbbell, taken from your home incline dumbbell press.
+    Your barbell bench (47.22 kg) is total bar plus plates, so it is not comparable
+    per hand. Second press of the day, after the machine: three angles at 3 sets each
+    is the volume that fits the 60 minute cap, so do NOT add sets here if the session
+    is running long.'
+  demo: exercises/0289-SpYC0Kp.gif
+  startingWeight: 27.29
+- id: tp_incline_db
+  name: Incline Dumbbell Press
+  sets: 3
+  reps: 10
+  muscle: Upper chest
+  equipment: Dumbbells + incline bench
+  description: 'Setup: Bench at 30 degrees, not higher, or the front delts take over
+    from the chest.
+
+    Execution: Press straight up over the collar bone, lower to a three-second count.
+
+    Tip: No incline bench? Raise one end of a flat bench on a plyo box, or overhead-press
+    instead.
+
+    '
+  demo: exercises/0314-ns0SIbU.gif
+  startingWeight: 27.29
+  notes: Reference load same as the home incline dumbbell press.
 - id: tp_machine_shoulder_press
   name: Machine Shoulder Press
   sets: 4
@@ -79,7 +121,7 @@ exercises:
     well below this.
 - id: tp_rope_pushdown
   name: Rope Triceps Pushdown
-  sets: 3
+  sets: 2
   reps: 12
   muscle: Triceps
   equipment: Cable machine + rope
