@@ -61,6 +61,65 @@ exercises:
       '
     demo: exercises/0289-SpYC0Kp.gif
   demo: exercises/0025-EIeI8Vf.gif
+- id: overhead_press
+  name: Overhead Press
+  muscle: Shoulders
+  equipment: Barbell
+  sets: 4
+  reps: 10
+  startingWeight: 24.54
+  notes: Primary shoulder builder
+  description: 'Setup: Stand with feet shoulder-width apart. Grip bar just outside
+    shoulders, bar resting on front delts/upper chest. Elbows slightly in front of
+    bar.
+
+
+    Execution: Brace core hard, squeeze glutes. Press bar straight up, moving head
+    back slightly to let bar pass, then forward once bar clears. Lock out overhead
+    with bar over mid-foot.
+
+
+    Key points: Don''t lean back excessively - this isn''t an incline press. Keep
+    core tight to protect lower back. Full lockout at top. Bar path should be as vertical
+    as possible.
+
+    '
+  alternatives:
+  - id: shoulder_press_machine
+    name: Shoulder Press Machine
+    equipment: Technogym Shoulder Press
+    description: 'Setup: Adjust seat so handles are at shoulder level. Sit with back
+      flat against pad, feet flat on floor. Grip handles with overhand grip.
+
+
+      Execution: Press handles overhead until arms are extended (don''t lock elbows
+      hard). Lower slowly to starting position.
+
+
+      Key points: Keep back against pad - don''t arch excessively. Controlled movement
+      throughout. Great for beginners or when fatigued. Safer than free weights for
+      heavy loads.
+
+      '
+    demo: exercises/0603-67n3r98.gif
+  - id: dumbbell_shoulder_press
+    name: Dumbbell Shoulder Press
+    equipment: Dumbbells
+    description: 'Setup: Sit on bench with back support or stand. Hold dumbbells at
+      shoulder level, palms facing forward. Elbows below wrists.
+
+
+      Execution: Press dumbbells overhead, bringing them slightly together at top.
+      Lower slowly to shoulder level.
+
+
+      Key points: Don''t lean back excessively. Allows natural wrist rotation. Each
+      arm works independently. Can be done seated or standing - standing requires
+      more core engagement.
+
+      '
+    demo: exercises/0361-84RyJf8.gif
+  demo: exercises/0426-A6wtbuL.gif
 - id: incline_dumbbell_press
   name: Incline Dumbbell Press
   muscle: Upper Chest
@@ -173,65 +232,6 @@ exercises:
       '
     demo: exercises/1269-UKWTJWR.gif
   demo: exercises/0576-DOoWcnA.gif
-- id: overhead_press
-  name: Overhead Press
-  muscle: Shoulders
-  equipment: Barbell
-  sets: 4
-  reps: 10
-  startingWeight: 24.54
-  notes: Primary shoulder builder
-  description: 'Setup: Stand with feet shoulder-width apart. Grip bar just outside
-    shoulders, bar resting on front delts/upper chest. Elbows slightly in front of
-    bar.
-
-
-    Execution: Brace core hard, squeeze glutes. Press bar straight up, moving head
-    back slightly to let bar pass, then forward once bar clears. Lock out overhead
-    with bar over mid-foot.
-
-
-    Key points: Don''t lean back excessively - this isn''t an incline press. Keep
-    core tight to protect lower back. Full lockout at top. Bar path should be as vertical
-    as possible.
-
-    '
-  alternatives:
-  - id: shoulder_press_machine
-    name: Shoulder Press Machine
-    equipment: Technogym Shoulder Press
-    description: 'Setup: Adjust seat so handles are at shoulder level. Sit with back
-      flat against pad, feet flat on floor. Grip handles with overhand grip.
-
-
-      Execution: Press handles overhead until arms are extended (don''t lock elbows
-      hard). Lower slowly to starting position.
-
-
-      Key points: Keep back against pad - don''t arch excessively. Controlled movement
-      throughout. Great for beginners or when fatigued. Safer than free weights for
-      heavy loads.
-
-      '
-    demo: exercises/0603-67n3r98.gif
-  - id: dumbbell_shoulder_press
-    name: Dumbbell Shoulder Press
-    equipment: Dumbbells
-    description: 'Setup: Sit on bench with back support or stand. Hold dumbbells at
-      shoulder level, palms facing forward. Elbows below wrists.
-
-
-      Execution: Press dumbbells overhead, bringing them slightly together at top.
-      Lower slowly to shoulder level.
-
-
-      Key points: Don''t lean back excessively. Allows natural wrist rotation. Each
-      arm works independently. Can be done seated or standing - standing requires
-      more core engagement.
-
-      '
-    demo: exercises/0361-84RyJf8.gif
-  demo: exercises/0426-A6wtbuL.gif
 - id: dumbbell_lateral_raise
   name: Dumbbell Lateral Raise
   muscle: Side Delts
@@ -277,7 +277,7 @@ exercises:
   name: Overhead Tricep Extension
   muscle: Triceps
   equipment: Dual Adjustable Pulley
-  sets: 3
+  sets: 2
   reps: 10-12
   startingWeight: 13.63
   notes: Long-head tricep builder - pairs with pushdown for full tricep development

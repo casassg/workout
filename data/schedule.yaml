@@ -1,64 +1,65 @@
 # Weekly schedule template
 # Push/Pull/Legs + Running rotation
-# Última revisió: 2026-11-28 (LAS VEGAS re:Invent HOTEL-GYM MODE, 30/11-5/12)
+# Última revisió: 2026-12-07 (back home in Houston after Las Vegas re:Invent; home gym plan restored)
 #
-# !! CURRENT MODE: Las Vegas, AWS re:Invent. The LINQ fitness center, 24h, Technogym:
-# selectorized machines (chest press, shoulder press, lat pulldown, seated row), dumbbells to
-# 34 kg, treadmills/ellipticals/bikes, no barbell, no Peloton. !!
-# Mon travel, Tue hotel push, Wed hotel pull, Thu hotel cardio, Fri hotel legs, Sat travel home.
-# Sessions at 06:00 before the conference day; 15-20k steps/day at the venue counts as work.
-# NO long run this week: the Strip is not a sensible running surface at conference hours.
-# REVERT to the home gym plan (push 60 + easy run, pull 60, push 60, long run 60, Sunday rest)
-# when he is back in Houston on Sunday 6/12. The home plan lives in commit 1936394.
+# Last full training week before the wedding: ceremony 19/12, welcome cocktail Friday 18/12.
+# Home gym: push + easy run Monday, pull Wednesday, push Friday, long run Saturday, Sunday rest.
+# The overhead press now comes SECOND in the push card, right after the bench: in Las Vegas it
+# went 24.54 kg flat for four sets from that position, against 22.27 then 17.74 at home from
+# fourth. Every session is capped at 60 min and validate.py fails the build if it goes over.
 
 week:
   monday:
-    type: "rest"
-    duration: 0
-    description: "Travel day to Las Vegas (re:Invent). No session: airport and hotel, walking only"
-    icon: "✈️"
-
-  tuesday:
     type: "gym"
-    workout: "hotel_push"
+    workout: "push"
     duration: 60
-    description: "Hotel push at 06:00: machine chest press, dumbbell bench 3x10, incline DB press 3x10, machine shoulder press 4x10, lateral raise, rope pushdown, ab crunch machine. 33 sets with abs, about 59 min"
+    description: "Push + abs. Overhead press second, right after the bench, four sets flat at 24.54: Las Vegas showed the limiter was the order of the session, not the shoulder"
     icon: "🏋️"
     includeAbs: true
+    extra:
+      type: "run"
+      workout: "easy_run"
+      duration: 35
+      description: "Easy run after dinner (18:00-19:00), 35 min conversational"
+      icon: "🏃"
+
+  tuesday:
+    type: "rest"
+    duration: 0
+    description: "Rest day - easy walk / active recovery"
+    icon: "🧘"
 
   wednesday:
     type: "gym"
-    workout: "hotel_pull"
-    duration: 50
-    description: "Hotel pull at 06:00: vertical traction machine 4x10, one-arm DB row, face pull, DB curl, ab crunch machine. 28 sets with abs, about 51 min"
+    workout: "pull"
+    duration: 60
+    description: "Back and biceps day + abs. Open the lat pulldown at 54.02 and take sets 3 and 4 to 56.29, the number from the hotel machine"
     icon: "🏋️"
     includeAbs: true
 
   thursday:
-    type: "gym"
-    workout: "hotel_cardio"
-    duration: 35
-    description: "Treadmill Zone 2 35' or bike 25-30'. Conference day: this is the session, not a run outside"
-    icon: "🏃"
+    type: "rest"
+    duration: 0
+    description: "Rest day - active recovery"
+    icon: "🧘"
 
   friday:
     type: "gym"
-    workout: "hotel_legs"
-    duration: 50
-    description: "Hotel legs at 06:00: goblet squat, split squat, DB Romanian deadlift, calf raise, plank. 28 sets with abs, about 51 min"
+    workout: "push"
+    duration: 60
+    description: "Push, second session of the week. Same order: bench, overhead press, incline, machine, lateral, triceps"
     icon: "🏋️"
     includeAbs: true
 
   saturday:
-    type: "rest"
-    duration: 0
-    description: "Travel home from Las Vegas. Rest day, walking only"
-    icon: "✈️"
+    type: "run"
+    workout: "long_run"
+    duration: 60
+    description: "Long run 60' moderate. Last long run before the wedding week: keep it easy and do not chase a record"
+    icon: "🏃"
 
   sunday:
-    type: "gym"
-    workout: "pull"
-    duration: 45
-    description: "Pull + abs. Moved here as a one-off: the back session has not happened since 28/10"
-    icon: "🏋️"
-    includeAbs: true
+    type: "rest"
+    duration: 0
+    description: "Rest day - walking only. Wedding week starts Monday 14/12: nothing heavy after Wednesday"
+    icon: "🧘"
