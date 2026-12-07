@@ -1,12 +1,15 @@
 # Weekly schedule template
 # Push/Pull/Legs + Running rotation
-# Última revisió: 2026-12-07 (back home in Houston after Las Vegas re:Invent; home gym plan restored)
+# Última revisió: 2026-12-07 (Houston rotation for Mon-Thu, then the Honduras wedding trip)
 #
-# Last full training week before the wedding: ceremony 19/12, welcome cocktail Friday 18/12.
-# Home gym: push + easy run Monday, pull Wednesday, push Friday, long run Saturday, Sunday rest.
-# The overhead press now comes SECOND in the push card, right after the bench: in Las Vegas it
-# went 24.54 kg flat for four sets from that position, against 22.27 then 17.74 at home from
-# fourth. Every session is capped at 60 min and validate.py fails the build if it goes over.
+# He flies to Honduras on Thursday and the wedding is 19/12 (welcome cocktail Friday 18/12).
+# Monday to Thursday morning are the HOUSTON rotation: push, pull, legs and an easy run,
+# every session capped at 60 min (validate.py fails the build if one projects over).
+# Legs on Wednesday and not a second push: the last leg session was 23/11 and after Thursday
+# there is no gym for nine days, so the pattern that needs the work is the one that goes stale.
+# The overhead press stays SECOND in the push card: 24.54 kg flat for four sets from that
+# position in Las Vegas, against 22.27 then 17.74 at home from fourth place.
+# From Friday the plan is the zero-equipment Honduras one: indoors only, no outdoor running.
 
 week:
   monday:
@@ -16,50 +19,46 @@ week:
     description: "Push + abs. Overhead press second, right after the bench, four sets flat at 24.54: Las Vegas showed the limiter was the order of the session, not the shoulder"
     icon: "🏋️"
     includeAbs: true
-    extra:
-      type: "run"
-      workout: "easy_run"
-      duration: 35
-      description: "Easy run after dinner (18:00-19:00), 35 min conversational"
-      icon: "🏃"
 
   tuesday:
-    type: "rest"
-    duration: 0
-    description: "Rest day - easy walk / active recovery"
-    icon: "🧘"
-
-  wednesday:
     type: "gym"
     workout: "pull"
     duration: 60
-    description: "Back and biceps day + abs. Open the lat pulldown at 54.02 and take sets 3 and 4 to 56.29, the number from the hotel machine"
+    description: "Pull + abs. Open the lat pulldown at 54.02 and take sets 3 and 4 to 56.29, the number from the hotel machine"
+    icon: "🏋️"
+    includeAbs: true
+
+  wednesday:
+    type: "gym"
+    workout: "legs"
+    duration: 60
+    description: "Legs + abs. The last leg session was 23/11 and after Thursday there is no gym for nine days, so this is the session that cannot wait"
     icon: "🏋️"
     includeAbs: true
 
   thursday:
-    type: "rest"
-    duration: 0
-    description: "Rest day - active recovery"
-    icon: "🧘"
+    type: "run"
+    workout: "easy_run"
+    duration: 40
+    description: "Travel day to Honduras. Easy run 40 min first thing, conversational, then pack and go: nothing heavy before a flight"
+    icon: "🏃"
 
   friday:
     type: "gym"
-    workout: "push"
-    duration: 60
-    description: "Push, second session of the week. Same order: bench, overhead press, incline, machine, lateral, triceps"
-    icon: "🏋️"
-    includeAbs: true
+    workout: "bodyweight_push"
+    duration: 30
+    description: "Honduras, no equipment: push-ups, pike push-ups, chair dips and plank. Indoors, 25-30 min, plus walking"
+    icon: "🤸"
 
   saturday:
-    type: "run"
-    workout: "long_run"
-    duration: 60
-    description: "Long run 60' moderate. Last long run before the wedding week: keep it easy and do not chase a record"
-    icon: "🏃"
+    type: "gym"
+    workout: "bodyweight_legs"
+    duration: 30
+    description: "Honduras, no equipment: split squats, glute bridge, wall sit and calf raises. No outdoor running, walking only"
+    icon: "🤸"
 
   sunday:
     type: "rest"
     duration: 0
-    description: "Rest day - walking only. Wedding week starts Monday 14/12: nothing heavy after Wednesday"
+    description: "Rest day - walking and mobility only. Wedding week: nothing heavy, arrive fresh for the 18th and the 19th"
     icon: "🧘"
