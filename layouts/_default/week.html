@@ -11,6 +11,9 @@
       <div class="min-w-0 flex-1">
         <h3 class="text-base font-semibold text-heading" data-day-label>{{ title . }}</h3>
         <p class="text-sm text-muted">{{ $day.description }}</p>
+        {{ with $day.extra }}
+        <p class="mt-1 text-xs font-medium text-accent">Bonus · {{ with .description }}{{ . }}{{ else }}{{ title .workout }}{{ end }}</p>
+        {{ end }}
       </div>
       <div class="text-sm text-muted whitespace-nowrap">{{ if ne $day.duration 0 }}{{ $day.duration }} min{{ end }}</div>
     </div>
