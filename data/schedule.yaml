@@ -1,15 +1,12 @@
 # Weekly schedule template
 # Push/Pull/Legs + Running rotation
-# Última revisió: 2026-12-07 (Houston rotation for Mon-Thu, then the Honduras wedding trip)
+# Última revisió: 2026-12-22 (HOME GYM MODE, back from the wedding trip)
 #
-# He flies to Honduras on Thursday and the wedding is 19/12 (welcome cocktail Friday 18/12).
-# Monday to Thursday morning are the HOUSTON rotation: push, pull, legs and an easy run,
-# every session capped at 60 min (validate.py fails the build if one projects over).
-# Legs on Wednesday and not a second push: the last leg session was 23/11 and after Thursday
-# there is no gym for nine days, so the pattern that needs the work is the one that goes stale.
-# The overhead press stays SECOND in the push card: 24.54 kg flat for four sets from that
-# position in Las Vegas, against 22.27 then 17.74 at home from fourth place.
-# From Friday the plan is the zero-equipment Honduras one: indoors only, no outdoor running.
+# Home gym plan restored: push + easy run Monday, pull Wednesday, push Friday,
+# long run Saturday, Sunday rest. The overhead press comes SECOND in the push card,
+# right after the bench: in Las Vegas it went 24.54 kg flat for four sets from that
+# position, against 22.27 then 17.74 at home from fourth. Every session is capped at
+# 60 min and validate.py fails the build if it goes over.
 
 week:
   monday:
@@ -19,46 +16,50 @@ week:
     description: "Push + abs. Overhead press second, right after the bench, four sets flat at 24.54: Las Vegas showed the limiter was the order of the session, not the shoulder"
     icon: "🏋️"
     includeAbs: true
+    extra:
+      type: "run"
+      workout: "easy_run"
+      duration: 35
+      description: "Easy run after dinner (18:00-19:00), 35 min conversational"
+      icon: "🏃"
 
   tuesday:
-    type: "gym"
-    workout: "pull"
-    duration: 60
-    description: "Pull + abs. Lat pulldown 54.02 flat for four sets: 56.29 is the Las Vegas machine number and this pulley stack is heavier at the same load, so do not chase it. Seated cable row 29.08 for all four sets, the gain of the month"
-    icon: "🏋️"
-    includeAbs: true
+    type: "rest"
+    duration: 0
+    description: "Rest day - easy walk / active recovery"
+    icon: "🧘"
 
   wednesday:
     type: "gym"
-    workout: "legs"
+    workout: "pull"
     duration: 60
-    description: "Legs + abs. The last leg session was 23/11 and after Thursday there is no gym for nine days, so this is the session that cannot wait"
+    description: "Pull + abs. Lat pulldown 54.02 flat for four sets: 56.29 is the Las Vegas machine number and this pulley stack is heavier at the same load, so do not chase it. Seated cable row 29.08 for all four sets"
     icon: "🏋️"
     includeAbs: true
 
   thursday:
-    type: "run"
-    workout: "easy_run"
-    duration: 40
-    description: "Travel day to Honduras. Easy run 40 min first thing, conversational, then pack and go: nothing heavy before a flight"
-    icon: "🏃"
+    type: "rest"
+    duration: 0
+    description: "Rest day - active recovery"
+    icon: "🧘"
 
   friday:
     type: "gym"
-    workout: "bodyweight_push"
-    duration: 30
-    description: "Honduras, no equipment: push-ups, pike push-ups, chair dips and plank. Indoors, 25-30 min, plus walking"
-    icon: "🤸"
+    workout: "push"
+    duration: 60
+    description: "Push, second session of the week. Same order: bench, overhead press, incline, machine, lateral, triceps"
+    icon: "🏋️"
+    includeAbs: true
 
   saturday:
-    type: "gym"
-    workout: "bodyweight_legs"
-    duration: 30
-    description: "Honduras, no equipment: split squats, glute bridge, wall sit and calf raises. No outdoor running, walking only"
-    icon: "🤸"
+    type: "run"
+    workout: "long_run"
+    duration: 60
+    description: "Long run 60' moderate. Keep it easy and do not chase a record"
+    icon: "🏃"
 
   sunday:
     type: "rest"
     duration: 0
-    description: "Rest day - walking and mobility only. Wedding week: nothing heavy, arrive fresh for the 18th and the 19th"
+    description: "Rest day - walking and mobility only"
     icon: "🧘"
